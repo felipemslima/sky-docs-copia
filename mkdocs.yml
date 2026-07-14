@@ -1,0 +1,53 @@
+site_name: SkyRats Docs (cópia pessoal)
+site_description: Base de conhecimento da equipe SkyRats
+site_url: https://felipemslima.github.io/sky-docs-copia/
+repo_url: https://github.com/felipemslima/sky-docs-copia
+repo_name: felipemslima/sky-docs-copia
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Início: index.md
+  - Como contribuir: contribuindo.md
+  - Onboarding: onboarding.md
+  - Hardware: hardware/index.md
+  - Software: software/index.md
+  - Voo e Missões: voo/index.md
+  - Decisões (ADR): decisoes/index.md
